@@ -55,12 +55,17 @@ b.  KCL:
 Calculation:
 
 a.   KVL:
+
+
+
  <img width="515" height="490" alt="image" src="https://github.com/user-attachments/assets/8c303f12-ed09-486b-a866-d4708a0b88f3" />
 <img width="532" height="165" alt="image" src="https://github.com/user-attachments/assets/f8c76eff-e55e-4668-ad85-5947b32af56f" />
 
 
 
 b.  KCL:
+
+
 <img width="536" height="510" alt="image" src="https://github.com/user-attachments/assets/489aaf0c-6b73-46f3-8ae0-02bb2e57fadf" />
 <img width="550" height="297" alt="image" src="https://github.com/user-attachments/assets/33171864-edd9-41af-af70-4aaf6c917cc4" />
 
@@ -71,11 +76,16 @@ b.  KCL:
 Tabulation:
 
 a.   KVL:
+
+
  <img width="505" height="250" alt="image" src="https://github.com/user-attachments/assets/493f0b26-903f-4918-81e7-b23dd020942b" />
 
 
 
 b.  KCL:
+
+
+
 <img width="553" height="205" alt="image" src="https://github.com/user-attachments/assets/fe5f1619-2429-4377-b99e-1f3f8fee4d46" />
 
 
