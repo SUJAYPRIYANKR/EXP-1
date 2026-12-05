@@ -44,12 +44,14 @@ CIRCUIT DIAGRAM:
 
 
 a.   KVL:
- <img width="1488" height="806" alt="image" src="https://github.com/user-attachments/assets/3f62b825-3669-4a2f-9aa9-961eaa3ef937" />
+<img width="490" height="460" alt="image" src="https://github.com/user-attachments/assets/15af929b-14e3-40ce-8278-a9693abb7515" />
+
+
 
 
 
 b.  KCL:
- <img width="1319" height="748" alt="image" src="https://github.com/user-attachments/assets/9c036072-da4a-4c91-8b86-cdcdbcf6c7a5" />
+<img width="548" height="437" alt="image" src="https://github.com/user-attachments/assets/a70e3bcf-885c-4025-8e63-485bf6260009" />
 
 
 Calculation:
@@ -93,4 +95,10 @@ b.  KCL:
 
 RESULT:
 
-Thus, for the given circuit, Kirchhoff’s Laws, (a) KVL and (b) KCL are proved.
+Thus, for the given circuit, Kirchhoff’s Laws, (a) KVL
+<img width="1133" height="628" alt="image" src="https://github.com/user-attachments/assets/2dd63ff6-5853-4c5e-8ceb-88fd57828efe" />
+
+and (b)
+<img width="1047" height="562" alt="image" src="https://github.com/user-attachments/assets/7c60f8c7-6afc-4c5b-b77a-51ad9f618a43" />
+
+KCL are proved.
